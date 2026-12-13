@@ -8,7 +8,7 @@ def home():
         "project": "DevOps360",
         "message": "Welcome to DevOps360!",
         "status": "Running",
-        "version": "1.0.0"
+        "version": "1.1.0"
     })
 
 @app.route("/health")
