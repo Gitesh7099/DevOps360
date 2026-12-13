@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: flask
-          image: ghcr.io/gitesh7099/devops360:240564dd0debd04638b863a911ce6b9a48c05b43
+          image: ghcr.io/gitesh7099/devops360:ebb186e138ef3006cff1f83a4687bb1fe1e0bdb7
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 5000
