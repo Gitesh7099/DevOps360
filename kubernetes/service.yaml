@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: devops360-service
+  namespace: devops360
+spec:
+  type: ClusterIP
+  selector:
+    app: devops360
+  ports:
+    - name: http
+      port: 80
+      targetPort: 5000
