@@ -1,0 +1,153 @@
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #080f1d;
+    color: #e2e8f0;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 7%;
+    background: #0e1728;
+    border-bottom: 1px solid #243247;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.brand {
+    font-size: 28px;
+    font-weight: 800;
+}
+span {
+    color: #38bdf8;
+}
+nav {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+nav a {
+    color: #94a3b8;
+    text-decoration: none;
+    font-size: 14px;
+}
+nav a:hover {
+    color: #38bdf8;
+}
+main {
+    max-width: 1400px;
+    margin: auto;
+    padding: 0 5%;
+}
+.hero {
+    text-align: center;
+    padding: 90px 20px;
+    background: radial-gradient(ellipse, #142c48 0%, transparent 70%);
+}
+.tag {
+    color: #38bdf8;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+h1 {
+    font-size: clamp(32px, 5vw, 62px);
+    line-height: 1.2;
+    margin: 22px 0;
+}
+p {
+    color: #94a3b8;
+    line-height: 1.7;
+}
+.hero p {
+    max-width: 650px;
+    margin: 0 auto 32px;
+}
+.button {
+    display: inline-block;
+    padding: 14px 26px;
+    background: #38bdf8;
+    color: #080f1d;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 8px;
+}
+.metrics, .tech-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+}
+.card, .panel {
+    background: #111c2e;
+    border: 1px solid #26364c;
+    border-radius: 12px;
+    padding: 24px;
+}
+.card:hover {
+    border-color: #38bdf8;
+}
+.card small {
+    color: #94a3b8;
+    letter-spacing: 1px;
+}
+.card h2 {
+    color: #38bdf8;
+    font-size: 25px;
+}
+.card p {
+    font-size: 14px;
+    margin-bottom: 0;
+}
+.panel, #technology {
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+.pipeline {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin: 30px 0;
+}
+.pipeline div {
+    background: #172b43;
+    border: 1px solid #315579;
+    border-radius: 8px;
+    padding: 22px 12px;
+    text-align: center;
+    flex: 1;
+    font-weight: bold;
+}
+.pipeline small {
+    display: block;
+    color: #94a3b8;
+    margin-top: 10px;
+    font-weight: normal;
+}
+.pipeline b {
+    color: #38bdf8;
+}
+footer {
+    text-align: center;
+    border-top: 1px solid #26364c;
+    padding: 25px;
+    color: #64748b;
+}
+@media (max-width: 800px) {
+    .pipeline {
+        flex-direction: column;
+    }
+    .pipeline div {
+        width: 100%;
+    }
+    .pipeline b {
+        transform: rotate(90deg);
+    }
+    .hero {
+        padding: 60px 10px;
+    }
+}

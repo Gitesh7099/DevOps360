@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevOps360 | Cloud Native Platform</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+    <div class="brand">DevOps<span>360</span></div>
+    <nav>
+        <a href="#overview">Overview</a>
+        <a href="#architecture">Architecture</a>
+        <a href="#technology">Technology</a>
+        <a href="https://github.com/Gitesh7099/DevOps360"
+           target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </nav>
+</header>
+
+<main>
+    <section class="hero" id="overview">
+        <div class="tag">CLOUD NATIVE • DEVOPS • AUTOMATION</div>
+        <h1>Automated Deployment<br><span>& Monitoring Platform</span></h1>
+        <p>From source code to cloud infrastructure — an integrated
+           DevOps platform built with modern automation technologies.</p>
+        <a class="button" href="#architecture">Explore Architecture</a>
+    </section>
+
+    <section class="metrics">
+        <article class="card">
+            <small>APPLICATION STATUS</small>
+            <h2 id="status">Checking...</h2>
+            <p>Live Flask health endpoint</p>
+        </article>
+        <article class="card">
+            <small>APPLICATION VERSION</small>
+            <h2 id="version">Loading...</h2>
+            <p>Current running release</p>
+        </article>
+        <article class="card">
+            <small>ORCHESTRATION</small>
+            <h2>Kubernetes</h2>
+            <p>K3s deployment architecture</p>
+        </article>
+        <article class="card">
+            <small>CLOUD PLATFORM</small>
+            <h2>AWS</h2>
+            <p>Terraform-managed infrastructure</p>
+        </article>
+    </section>
+
+    <section class="panel" id="architecture">
+        <div class="tag">DELIVERY WORKFLOW</div>
+        <h2>DevOps Pipeline Architecture</h2>
+        <div class="pipeline">
+            <div>GitHub<small>Source Code</small></div>
+            <b>→</b>
+            <div>GitHub Actions<small>Test & Build</small></div>
+            <b>→</b>
+            <div>GHCR<small>Container Registry</small></div>
+            <b>→</b>
+            <div>Kubernetes<small>Deployment</small></div>
+            <b>→</b>
+            <div>Flask<small>Application</small></div>
+        </div>
+    </section>
+
+    <section id="technology">
+        <div class="tag">ENGINEERING STACK</div>
+        <h2>Technologies & Tools</h2>
+        <div class="tech-grid">
+            <article class="card"><h3>Linux</h3><p>Server administration</p></article>
+            <article class="card"><h3>Terraform</h3><p>Infrastructure as Code</p></article>
+            <article class="card"><h3>Amazon EC2</h3><p>Cloud infrastructure</p></article>
+            <article class="card"><h3>Docker</h3><p>Containerization</p></article>
+            <article class="card"><h3>Kubernetes</h3><p>Container orchestration</p></article>
+            <article class="card"><h3>GitHub Actions</h3><p>Automated testing and builds</p></article>
+            <article class="card"><h3>GHCR</h3><p>Container image registry</p></article>
+            <article class="card"><h3>Python Flask</h3><p>Backend application</p></article>
+        </div>
+    </section>
+
+    <section class="panel">
+        <h2>Platform Capabilities</h2>
+        <div class="tech-grid">
+            <article><h3>01 — Automation</h3><p>Infrastructure provisioning and automated image builds.</p></article>
+            <article><h3>02 — Reliability</h3><p>Kubernetes replicas, health probes and self-healing.</p></article>
+            <article><h3>03 — Release Management</h3><p>Rolling updates and deployment rollback.</p></article>
+            <article><h3>04 — Observability</h3><p>Live application health checks. Prometheus and Grafana integration planned.</p></article>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>DevOps360 | Designed and Developed by Gitesh</p>
+    <small id="updated">Waiting for health check...</small>
+</footer>
+
+<script>
+async function refreshDashboard() {
+    const status = document.getElementById("status");
+    const version = document.getElementById("version");
+
+    try {
+        const [health, app] = await Promise.all([
+            fetch("/health", {cache: "no-store"}),
+            fetch("/", {cache: "no-store"})
+        ]);
+
+        if (!health.ok || !app.ok) throw new Error("Unhealthy");
+
+        const data = await app.json();
+        status.textContent = "● Healthy";
+        status.style.color = "#4ade80";
+        version.textContent = "v" + data.version;
+    } catch (error) {
+        status.textContent = "● Unavailable";
+        status.style.color = "#f87171";
+        version.textContent = "Unknown";
+    }
+
+    document.getElementById("updated").textContent =
+        "Last health check: " + new Date().toLocaleTimeString();
+}
+refreshDashboard();
+setInterval(refreshDashboard, 10000);
+</script>
+</body>
+</html>
