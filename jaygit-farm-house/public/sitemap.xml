@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://jaygit.example/</loc></url>
+  <url><loc>https://jaygit.example/stay</loc></url>
+  <url><loc>https://jaygit.example/agriculture</loc></url>
+  <url><loc>https://jaygit.example/dining</loc></url>
+  <url><loc>https://jaygit.example/events</loc></url>
+  <url><loc>https://jaygit.example/products</loc></url>
+  <url><loc>https://jaygit.example/gallery</loc></url>
+  <url><loc>https://jaygit.example/about</loc></url>
+  <url><loc>https://jaygit.example/contact</loc></url>
+  <url><loc>https://jaygit.example/book</loc></url>
+</urlset>

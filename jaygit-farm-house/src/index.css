@@ -1,0 +1,97 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: 'Cormorant Garamond', Georgia, serif;
+    --font-body: 'Lato', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono-num {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px) translateX(0px);
+    opacity: 0.45;
+  }
+  50% {
+    transform: translateY(-14px) translateX(6px);
+    opacity: 0.95;
+  }
+}
+
+@keyframes rippleWater {
+  0%, 100% {
+    transform: translateX(0px);
+    opacity: 0.55;
+  }
+  50% {
+    transform: translateX(6px);
+    opacity: 0.9;
+  }
+}
+
+@keyframes birdGlide {
+  0% {
+    transform: translateX(-18px) translateY(0px);
+  }
+  50% {
+    transform: translateX(18px) translateY(-6px);
+  }
+  100% {
+    transform: translateX(-18px) translateY(0px);
+  }
+}
+
+.animate-firefly {
+  animation: floatSlow 5.5s ease-in-out infinite;
+}
+
+.animate-water {
+  animation: rippleWater 4.5s ease-in-out infinite;
+}
+
+.animate-bird {
+  animation: birdGlide 9s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-firefly,
+  .animate-water,
+  .animate-bird {
+    animation: none !important;
+  }
+}
+
+@media print {
+  header,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #111111 !important;
+  }
+}

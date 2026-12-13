@@ -1,0 +1,1153 @@
+# MASTER PROMPT — JAYGIT Farm House
+
+## 1. Role and objective
+
+Act as a senior full-stack web developer, creative UI/UX designer, hospitality website specialist, brand designer and animation expert.
+
+Design and develop a complete, beautiful, highly interactive and responsive website for a business named **JAYGIT Farm House**.
+
+JAYGIT Farm House is an agro-tourism destination combining agriculture, countryside hospitality, nature experiences, camping, educational farm visits, organic products, entertainment and event celebrations.
+
+The website should make visitors feel connected to nature from the moment they open it.
+
+Do not create an ordinary hotel website or use a generic-looking template. Create an original, classic, elegant and visually immersive website with a premium countryside resort experience.
+
+The website must have a public welcome dashboard, customer login, registration, customer dashboard and a functional demonstration booking system.
+
+## 2. Business information
+
+Business name: JAYGIT Farm House
+
+Tagline: Reconnect with Nature. Rediscover Life.
+
+Business categories:
+
+- Agro-tourism
+- Farmhouse accommodation
+- Countryside resort
+- Hotel and hospitality
+- Camping and outdoor activities
+- Agricultural education
+- Crop land visits
+- Mango tree gardens
+- Water reservoirs
+- Dairy farming
+- Organic spice manufacturing
+- Farm-to-table dining
+- Musical nights
+- Wedding and marriage celebrations
+- Birthday parties
+- Corporate events
+- Family gatherings
+- School and college educational visits
+
+The main objective is to provide visitors with an opportunity to understand agriculture, experience rural life, enjoy delicious food and relax in a beautiful natural environment.
+
+## 3. Technology stack
+
+Use modern, free and open-source technologies.
+
+Frontend:
+
+- React.js
+- Vite
+- TypeScript
+- Tailwind CSS
+- Framer Motion
+- GSAP and ScrollTrigger
+- Lucide React icons
+- React Router
+- Swiper.js
+- Optional Three.js for lightweight interactive nature elements
+
+Backend:
+
+- Node.js
+- Express.js
+- REST API
+
+Database:
+
+- SQLite for the initial trial version
+- Database architecture suitable for future PostgreSQL migration
+
+Authentication:
+
+- Secure customer registration
+- Email and password login
+- Password hashing using bcrypt
+- Secure HTTP-only session cookies
+- Protected customer dashboard routes
+
+Use a simple, modular and maintainable architecture.
+
+The trial website must run without requiring any paid API, paid database or paid third-party subscription.
+
+## 4. Visual design and branding
+
+Create a classic luxury countryside aesthetic.
+
+Color palette:
+
+- Forest Green: #183D2B
+- Olive Green: #789461
+- Warm Cream: #F7F2E8
+- Earth Brown: #C49A6C
+- Antique Gold: #D4AF67
+- Charcoal: #252B25
+- White: #FFFFFF
+
+Typography:
+
+- Playfair Display or Cormorant Garamond for elegant headings
+- Inter or Lato for body text
+- Optional handwritten typography for small decorative captions
+
+Design elements:
+
+- Natural wood textures
+- Botanical illustrations
+- Elegant leaf patterns
+- Organic curved section dividers
+- Vintage agricultural illustrations
+- Large cinematic photography
+- Soft shadows
+- Rounded image frames
+- Premium editorial layouts
+- Subtle gold accents
+- Beautiful white space
+
+Avoid excessive glassmorphism, neon colors and futuristic technology-style designs.
+
+The website should feel warm, peaceful, welcoming, luxurious and authentic.
+
+Create an original SVG logo for JAYGIT Farm House featuring agricultural fields, a rising sun, trees and a farmhouse.
+
+## 5. Photography and visual assets
+
+For the trial version, use suitable high-quality photographs from free stock photography websites such as Unsplash and Pexels.
+
+Find and use relevant images of:
+
+- Indian agricultural landscapes
+- Green crop fields
+- Farmers working in fields
+- Mango orchards
+- Countryside farmhouses
+- Wooden cottages
+- Luxury rural accommodation
+- Camping tents
+- Campfires
+- Acoustic guitar performances
+- Outdoor musical evenings
+- Water reservoirs
+- Dairy farms and cows
+- Organic spices
+- Traditional Indian food
+- Garden restaurants
+- Outdoor weddings
+- Floral wedding decorations
+- Family picnics
+- Children learning agriculture
+- Sunrise and sunset landscapes
+
+Prefer photographs that resemble the Indian countryside and Maharashtra's agricultural environment.
+
+Download permitted images into the local project assets folder instead of relying on unstable external image URLs.
+
+Optimize images into WebP format wherever possible.
+
+Maintain an image credits file containing original source URLs and licensing information.
+
+Clearly identify stock photography as illustrative demo imagery. Do not represent unrelated properties as actual JAYGIT facilities.
+
+Do not use watermarked or unlicensed photographs.
+
+## 6. Animated welcome screen
+
+Create a short and elegant welcome animation.
+
+Display:
+
+JAYGIT FARM HOUSE
+
+"Reconnect with Nature. Rediscover Life."
+
+Animation concept:
+
+- Rising sun
+- Slowly appearing agricultural fields
+- Growing plant or leaf animation
+- Gentle logo reveal
+- Smooth transition into the homepage
+
+Keep the loading experience short and allow visitors to skip it.
+
+## 7. Public welcome dashboard
+
+Create a beautiful public landing page that visitors can explore without logging in.
+
+Include a transparent navigation bar over the hero section that becomes a solid cream or forest-green navigation bar when scrolling.
+
+Navigation:
+
+- Home
+- About Us
+- Experiences
+- Stay & Camping
+- Agriculture
+- Food & Dining
+- Events & Weddings
+- Organic Products
+- Gallery
+- Contact
+- Login
+- Book Your Visit
+
+Use a mobile-friendly hamburger menu.
+
+Add a prominent Book Your Visit button throughout the website.
+
+## 8. Cinematic hero section
+
+Create a full-screen cinematic hero section with a beautiful image carousel or muted background video.
+
+Display the main heading:
+
+"Where Nature Meets Comfort"
+
+Supporting text:
+
+"Discover the beauty of rural life, experience authentic agriculture, enjoy peaceful stays and create unforgettable memories at JAYGIT Farm House."
+
+Primary buttons:
+
+- Explore Our Farm
+- Book Your Experience
+
+Create a rotating image slideshow featuring:
+
+1. Sunrise over green agricultural fields
+2. Beautiful farmhouse accommodation
+3. Lakeside camping
+4. Mango gardens
+5. Outdoor musical evenings
+6. Garden weddings
+
+Add smooth crossfade transitions, subtle parallax scrolling, animated typography and a scroll-down indicator.
+
+Do not autoplay audio.
+
+## 9. Welcome to JAYGIT section
+
+Create a visually rich introduction with overlapping images and elegant typography.
+
+Suggested content:
+
+"Welcome to JAYGIT Farm House, a peaceful countryside destination where agriculture, nature and hospitality come together. Walk through green fields, explore mango orchards, discover traditional farming practices, enjoy freshly prepared meals and experience memorable evenings under the stars."
+
+Add attractive feature cards for:
+
+- Nature and relaxation
+- Authentic farm experiences
+- Comfortable accommodation
+- Fresh farm food
+- Family-friendly activities
+- Celebrations and events
+
+Include a Discover Our Story button.
+
+## 10. Explore our experiences
+
+Create a premium interactive experience gallery using large photography cards.
+
+Each card should have an image, title, short description, hover animation and Explore More button.
+
+Include:
+
+### Agricultural Farm Tour
+
+Explore crop lands, understand farming techniques and learn how agricultural products are cultivated.
+
+### Mango Garden
+
+Walk through beautiful mango orchards and enjoy seasonal agricultural experiences.
+
+### Water Reservoirs
+
+Discover the importance of water conservation, irrigation and agricultural water management through safe guided visits.
+
+### Dairy Farm
+
+Learn about dairy farming, cattle care, milk production and everyday farm activities.
+
+### Organic Spice Manufacturing
+
+Discover how spices are cultivated, dried, processed, ground and packaged.
+
+### Camping Under the Stars
+
+Enjoy outdoor camping, campfires and peaceful nights surrounded by nature.
+
+### Musical Evenings
+
+Experience acoustic guitar, live music and relaxing evening entertainment.
+
+### Farm-to-Table Dining
+
+Enjoy freshly prepared meals inspired by traditional Indian and Maharashtrian cuisine.
+
+### Garden Experiences
+
+Relax in beautiful landscaped gardens and enjoy nature walks.
+
+### Educational Farm Visits
+
+Provide interactive agricultural learning experiences for school students, college students and agricultural enthusiasts.
+
+## 11. Interactive farm map
+
+Create a beautiful illustrated 2D isometric farm map.
+
+Include conceptual locations for:
+
+- Main entrance
+- Reception
+- Farmhouse accommodation
+- Camping zone
+- Mango orchard
+- Crop fields
+- Water reservoirs
+- Dairy farm
+- Spice manufacturing unit
+- Restaurant
+- Garden
+- Wedding lawn
+- Musical evening area
+
+Visitors should be able to click or tap each location to see its description, photograph and available activities.
+
+Add subtle animated water, trees, birds and walking paths.
+
+Clearly label the map as an illustrative layout until the actual farm layout is provided.
+
+Ensure the map is responsive and easy to navigate on mobile devices.
+
+## 12. Stay and accommodation section
+
+Create a dedicated accommodation page.
+
+For the demonstration, include sample accommodation categories:
+
+- Classic Farmhouse Room
+- Premium Nature Cottage
+- Family Farm Stay
+- Garden View Room
+- Lakeside Camping Tent
+- Group Camping Experience
+
+Each accommodation card should include:
+
+- High-quality photograph
+- Accommodation name
+- Short description
+- Guest capacity
+- Sample amenities
+- Demonstration price
+- View Details button
+- Book Now button
+
+Include an image carousel and detailed accommodation modal.
+
+Suggested demonstration prices:
+
+- Classic Farmhouse Room: ₹2,499 per night
+- Premium Nature Cottage: ₹3,999 per night
+- Family Farm Stay: ₹5,999 per night
+- Camping Tent: ₹1,499 per person
+
+Clearly label these prices and accommodation categories as sample information.
+
+## 13. Agriculture and educational experiences
+
+Create a dedicated agriculture learning page.
+
+Explain the following concepts using beautiful illustrations, photographs and animated diagrams:
+
+- Soil preparation
+- Seed selection
+- Sowing
+- Irrigation
+- Crop growth
+- Harvesting
+- Agricultural product processing
+- Organic farming practices
+- Water conservation
+- Sustainable agriculture
+- Dairy farming
+- Spice production
+
+Create an interactive crop lifecycle timeline.
+
+Soil Preparation → Sowing → Irrigation → Growth → Harvesting → Processing
+
+Each stage should expand to display educational information.
+
+Include a section called "Become a Farmer for a Day" where visitors can explore guided farming activities.
+
+Add booking options for:
+
+- School educational tours
+- College educational tours
+- Family agricultural experiences
+- Group farm visits
+
+Do not imply that visitors may operate dangerous farming machinery or enter restricted areas without supervision.
+
+## 14. Food and dining section
+
+Create an elegant farm-to-table restaurant experience.
+
+Heading:
+
+"Fresh from Our Farm, Served with Love"
+
+Include sample menu categories:
+
+- Traditional Maharashtrian breakfast
+- Vegetarian thali
+- Traditional Indian meals
+- Seasonal farm vegetables
+- Fresh dairy products
+- Organic spice-inspired dishes
+- Evening snacks
+- Tea and refreshments
+- Special dinner experiences
+
+Use premium food photography.
+
+Add a menu viewer with category filtering.
+
+Include dietary and allergy information placeholders that can be updated by the owner.
+
+Do not claim that every ingredient is organically certified or produced on the farm unless verified.
+
+## 15. Nightlife and entertainment
+
+Create a visually immersive evening experience section.
+
+Use a dark forest-green background with warm golden lighting.
+
+Display:
+
+"When the Sun Sets, the Memories Begin"
+
+Include:
+
+- Acoustic guitar performances
+- Live music
+- Campfire evenings
+- Stargazing
+- Outdoor dining
+- Group activities
+- Special festive evenings
+
+Use subtle animated fireflies, stars, warm light effects and campfire illustrations.
+
+Include a sample event calendar with upcoming entertainment programs.
+
+Clearly label sample events as demonstration schedules.
+
+## 16. Events, weddings and celebrations
+
+Create a premium event booking page.
+
+Event categories:
+
+- Weddings and marriages
+- Engagement ceremonies
+- Birthday parties
+- Anniversary celebrations
+- Family gatherings
+- Corporate outings
+- School and college trips
+- Private parties
+- Cultural events
+- Group picnics
+
+Use beautiful wedding lawn and outdoor celebration photography.
+
+Each event category should include:
+
+- Event description
+- Sample guest capacity
+- Venue photographs
+- Available facilities
+- Customization options
+- Request a Quote button
+- Book Event button
+
+Create a dedicated wedding section with elegant floral illustrations, romantic typography and smooth image transitions.
+
+Do not display unverified venue capacity as actual capacity.
+
+## 17. Organic products and spice manufacturing
+
+Create a product showcase section called:
+
+"From Our Soil to Your Home"
+
+Display sample product categories:
+
+- Turmeric powder
+- Red chilli powder
+- Coriander powder
+- Cumin
+- Garam masala
+- Traditional spice blends
+- Seasonal mangoes
+- Fresh agricultural produce
+- Dairy products
+
+Include:
+
+- Product photographs
+- Product descriptions
+- Sample packaging
+- Manufacturing process information
+- Product category filters
+- Product inquiry button
+
+For the trial version, create a product catalog rather than a full e-commerce checkout system.
+
+Add an animated spice production workflow:
+
+Cultivation → Harvesting → Cleaning → Drying → Grinding → Packaging
+
+Do not fabricate organic certifications, food safety licenses or nutritional claims.
+
+## 18. Gallery section
+
+Create a visually impressive masonry-style photo gallery.
+
+Gallery categories:
+
+- Farm and agriculture
+- Mango garden
+- Accommodation
+- Camping
+- Water reservoirs
+- Dairy farm
+- Food
+- Organic spices
+- Musical evenings
+- Weddings
+- Gardens
+
+Include:
+
+- Category filters
+- Full-screen image lightbox
+- Smooth image transitions
+- Zoom functionality
+- Previous and next navigation
+- Lazy-loaded images
+- Mobile swipe gestures
+
+Create a beautiful "Life at JAYGIT" photo collection.
+
+## 19. Customer login and registration
+
+Create a dedicated login page with a split-screen design.
+
+Left side:
+
+Beautiful countryside photograph, JAYGIT logo and welcome message.
+
+Right side:
+
+Clean and simple login form.
+
+Login fields:
+
+- Email address
+- Password
+- Show or hide password
+- Remember me
+- Login button
+- Forgot password
+- Create account
+
+Registration fields:
+
+- Full name
+- Email address
+- Mobile number
+- Password
+- Confirm password
+- Terms and conditions agreement
+
+Implement secure server-side authentication and input validation.
+
+Include proper loading states and clear error messages.
+
+For the trial version, provide a one-click Demo Customer Login using a restricted demonstration account.
+
+Do not require visitors to submit real personal information to explore the demonstration.
+
+If email-based password recovery is not configured, clearly mark it unavailable in demo mode.
+
+## 20. Customer dashboard
+
+After successful login, redirect the customer to a beautiful personalized dashboard.
+
+Display:
+
+"Welcome to JAYGIT Farm House, [Customer Name]"
+
+Dashboard navigation:
+
+- Overview
+- Book a Stay
+- Book Camping
+- Book an Event
+- Farm Experiences
+- My Bookings
+- My Profile
+- Contact Support
+- Logout
+
+Dashboard overview cards:
+
+- Upcoming bookings
+- Booking history
+- Pending requests
+- Available experiences
+
+Add personalized experience recommendations using simple predefined rules.
+
+Include upcoming visit information, booking status and quick booking buttons.
+
+Maintain the same classic countryside visual theme.
+
+Do not make the dashboard look like a generic corporate admin panel.
+
+## 21. Complete booking system
+
+Create a functional multi-step booking system.
+
+### Step 1: Select booking type
+
+- Farmhouse stay
+- Hotel accommodation
+- Camping
+- Wedding or marriage
+- Birthday party
+- Corporate event
+- Family gathering
+- Educational farm visit
+- Day picnic
+- Custom event
+
+### Step 2: Select dates
+
+For accommodation:
+
+- Check-in date
+- Check-out date
+
+For events:
+
+- Event date
+- Preferred time
+- Event duration
+
+### Step 3: Guest information
+
+- Number of adults
+- Number of children
+- Number of rooms or tents
+- Number of event guests
+
+### Step 4: Select additional experiences
+
+- Guided farm tour
+- Dairy farm visit
+- Mango garden visit
+- Spice manufacturing tour
+- Breakfast
+- Lunch
+- Dinner
+- Musical evening
+- Campfire experience
+- Event decoration
+
+### Step 5: Booking summary
+
+Display:
+
+- Selected booking type
+- Dates
+- Guest count
+- Accommodation or venue
+- Additional services
+- Estimated sample price
+- Special requests
+
+### Step 6: Submit booking request
+
+Save the booking request to the database.
+
+Generate a unique booking reference number.
+
+Display a confirmation page with the booking details and a button to view My Bookings.
+
+For the trial version:
+
+- Do not integrate real payments.
+- Do not collect card or bank details.
+- Use simulated inventory and availability.
+- Clearly label every reservation as a demo booking request.
+- Do not imply that real accommodation or event availability has been confirmed.
+
+Implement date validation, guest count validation and server-side price calculation.
+
+## 22. My bookings page
+
+Allow customers to:
+
+- View current booking requests
+- View previous bookings
+- View booking reference numbers
+- View selected dates
+- View estimated charges
+- View booking details
+- Request cancellation
+- Download a printable booking summary
+
+Booking statuses:
+
+- Pending
+- Approved
+- Rejected
+- Cancelled
+- Completed
+
+Ensure customers can access only their own bookings.
+
+## 23. Basic administrator dashboard
+
+Create a separate protected admin dashboard for demonstration and future business management.
+
+Admin features:
+
+- View booking requests
+- Approve or reject bookings
+- Manage accommodation categories
+- Manage event categories
+- Manage sample prices
+- Manage availability
+- View customer information
+- Manage experience packages
+- Manage organic product listings
+- Manage gallery images
+- View contact inquiries
+
+Dashboard statistics:
+
+- Total booking requests
+- Pending bookings
+- Approved bookings
+- Upcoming events
+- Accommodation reservations
+
+Implement role-based access control on the backend.
+
+Keep the demonstration administrator account restricted and separate from real production credentials.
+
+## 24. About us page
+
+Use the following sample business description:
+
+"JAYGIT Farm House was envisioned as a place where people could reconnect with nature and discover the beauty of agricultural life. Our concept brings together traditional farming, sustainable practices, comfortable hospitality and memorable countryside experiences.
+
+From exploring crop fields and mango orchards to enjoying freshly prepared meals and peaceful evenings, JAYGIT Farm House celebrates the connection between people, agriculture and nature."
+
+Include sections for:
+
+- Our story
+- Our vision
+- Our mission
+- Our farming philosophy
+- Sustainability
+- Rural hospitality
+- Agricultural education
+
+Use illustrative images and sample content for the trial version.
+
+Do not invent founder names, establishment dates, farm acreage, awards or business certifications.
+
+## 25. Contact page
+
+Create a beautiful contact page with sample information.
+
+Business name: JAYGIT Farm House
+
+Sample location: Countryside, Maharashtra, India
+
+Sample email: contact@jaygit.example
+
+Sample phone: +91 XXXXX XXXXX
+
+Sample reception hours: 8:00 AM – 8:00 PM
+
+Clearly mark all contact details as demonstration information.
+
+Include a contact form:
+
+- Full name
+- Email
+- Phone number
+- Inquiry type
+- Message
+
+Save demonstration inquiries to the database.
+
+Add a location map placeholder until the actual address is provided.
+
+Include placeholders for WhatsApp, Instagram and Facebook links.
+
+Do not redirect visitors to unrelated businesses or random real phone numbers.
+
+## 26. Additional premium features
+
+Add the following features to enhance the customer experience:
+
+### Plan Your Perfect Day
+
+Create an interactive itinerary planner where visitors select their interests and receive a suggested farm visit schedule.
+
+Example:
+
+- 8:00 AM — Welcome breakfast
+- 9:00 AM — Agricultural farm tour
+- 11:00 AM — Dairy farm visit
+- 1:00 PM — Traditional lunch
+- 3:00 PM — Mango garden walk
+- 5:00 PM — Evening refreshments
+- 7:00 PM — Guitar and campfire evening
+
+### Seasonal experiences
+
+Display seasonal agricultural activities, mango experiences, monsoon greenery and winter camping.
+
+### Frequently asked questions
+
+Include expandable FAQs about accommodation, food, farming activities, camping, events, children, accessibility and bookings.
+
+### Multilingual support
+
+Include English, Marathi and Hindi language options.
+
+Ensure translations are complete and consistent.
+
+### Floating booking button
+
+Add a mobile-friendly floating Book Now button.
+
+### Day and night visual theme
+
+Allow visitors to switch between a bright countryside theme and a warm evening theme.
+
+### Guest testimonials
+
+Create a testimonial component using clearly labelled fictional demo content or leave it ready for real customer reviews.
+
+Do not present invented reviews as genuine customer feedback.
+
+## 27. Animation requirements
+
+Implement elegant, natural and smooth animations.
+
+Include:
+
+- Cinematic image transitions
+- Smooth scrolling
+- Parallax photography
+- Staggered text reveals
+- Scroll-triggered animations
+- Animated leaves
+- Subtle floating particles
+- Botanical line animations
+- Organic section transitions
+- Image zoom on hover
+- Animated navigation indicators
+- Smooth page transitions
+- Interactive farm map animations
+- Animated booking progress indicator
+- Subtle 3D card effects
+- Elegant loading animations
+
+Use animation to enhance the atmosphere without distracting visitors.
+
+Respect reduced-motion accessibility preferences.
+
+Avoid heavy animations that slow down mobile devices.
+
+## 28. Footer
+
+Create a premium forest-green footer.
+
+Include:
+
+- JAYGIT Farm House logo
+- Brand tagline
+- Quick links
+- Accommodation links
+- Agricultural experiences
+- Event booking links
+- Contact information
+- Social media placeholders
+- Privacy policy
+- Terms and conditions
+- Booking and cancellation policy
+- Back to top button
+- Dynamic copyright year
+
+Footer tagline:
+
+"Rooted in Nature. Growing Memories."
+
+## 29. Responsive design and accessibility
+
+Ensure the website works correctly on:
+
+- Desktop computers
+- Laptops
+- Tablets
+- Android smartphones
+- iPhones
+
+Requirements:
+
+- Mobile-first booking experience
+- Large touch-friendly buttons
+- Responsive image layouts
+- Readable typography
+- Accessible color contrast
+- Keyboard navigation
+- Proper form labels
+- Accessible dialogs
+- No horizontal scrolling
+- No overlapping content
+- Optimized mobile animations
+
+The interface must be simple enough for customers of all age groups.
+
+## 30. SEO and performance
+
+Implement:
+
+- Semantic HTML
+- SEO-friendly page titles
+- Meta descriptions
+- Open Graph metadata
+- Sitemap.xml
+- Robots.txt
+- Custom favicon
+- Optimized images
+- Lazy loading
+- Route-based code splitting
+- Browser caching
+- Responsive image sizes
+- Fast loading performance
+
+Target Lighthouse scores above 90 where feasible.
+
+Do not claim performance results without actual testing.
+
+Keep the trial website excluded from search engine indexing until the actual business information is ready.
+
+## 31. Security requirements
+
+Implement:
+
+- Password hashing
+- Secure session management
+- CSRF protection where applicable
+- Input sanitization
+- Server-side validation
+- SQL injection prevention
+- Rate limiting
+- Protected API endpoints
+- Role-based access control
+- Environment variables
+- Secure HTTP headers
+
+Do not expose passwords, API secrets or database credentials in frontend code.
+
+Do not store authentication tokens or passwords in localStorage.
+
+Create an .env.example file without real secrets.
+
+Use demonstration accounts and sample customer information for testing.
+
+## 32. DevOps and deployment readiness
+
+Prepare the complete website for future DevOps implementation.
+
+Generate:
+
+- Frontend Dockerfile
+- Backend Dockerfile
+- Docker Compose configuration
+- Nginx reverse proxy configuration
+- Persistent SQLite database volume
+- .dockerignore
+- .gitignore
+- GitHub Actions CI workflow
+- Health check endpoints
+- README.md
+- Deployment documentation
+
+The website should support:
+
+- Local development
+- Docker container deployment
+- Linux server deployment
+- Kubernetes deployment with suitable persistent storage
+- Cloudflare Tunnel for temporary public testing
+
+Use multi-stage Docker builds and optimized production images.
+
+Provide a single Docker Compose command to start the complete application.
+
+Do not automatically create paid cloud infrastructure or purchase a domain.
+
+## 33. Project folder structure
+
+Create a clean project structure:
+
+jaygit-farmhouse/
+- frontend/
+  - public/
+    - images/
+    - logo/
+  - src/
+    - components/
+    - pages/
+    - sections/
+    - animations/
+    - layouts/
+    - hooks/
+    - services/
+    - context/
+    - data/
+    - translations/
+    - styles/
+  - Dockerfile
+  - package.json
+- backend/
+  - src/
+    - controllers/
+    - routes/
+    - middleware/
+    - models/
+    - services/
+    - database/
+  - Dockerfile
+  - package.json
+- nginx/
+  - default.conf
+- kubernetes/
+- .github/
+  - workflows/
+- docs/
+- docker-compose.yml
+- .env.example
+- .gitignore
+- IMAGE_CREDITS.md
+- README.md
+
+Store business information, sample prices, experiences and contact details in centralized configuration files.
+
+Make it easy to replace all demonstration content with actual business information later.
+
+## 34. Development execution instructions
+
+First:
+
+1. Analyze all requirements.
+2. Create a complete implementation plan.
+3. Design the brand identity.
+4. Prepare the website architecture.
+5. Create the database schema.
+6. Collect suitable licensed photographs.
+7. Establish the project folder structure.
+
+Then implement the complete working website.
+
+Do not stop after creating a design mockup.
+
+Do not provide incomplete code or placeholder functions for essential booking and login functionality.
+
+Create all required source files.
+
+Install dependencies.
+
+Initialize the database and seed demonstration data.
+
+Start the frontend and backend servers.
+
+Test the website in a browser.
+
+Verify:
+
+- Homepage navigation
+- Customer registration
+- Customer login
+- Demo login
+- Protected routes
+- Booking submission
+- Booking history
+- Administrator access
+- Booking approval
+- Contact inquiries
+- Gallery filters
+- Mobile responsiveness
+- Animations
+- Production build
+- Docker Compose deployment
+
+Fix all compilation errors, broken links, missing images and functional issues before completing the task.
+
+## 35. Final deliverables
+
+Provide:
+
+- Complete working website source code
+- Premium responsive welcome dashboard
+- Original JAYGIT Farm House branding
+- Customer login and registration
+- Customer dashboard
+- Functional demonstration booking system
+- Administrator dashboard
+- Interactive agricultural farm map
+- Accommodation showcase
+- Wedding and event booking pages
+- Organic product catalog
+- Agricultural education pages
+- Interactive gallery
+- Database with sample data
+- Docker deployment configuration
+- GitHub Actions workflow
+- Local execution instructions
+- Free temporary hosting instructions
+- Technical documentation
+- Testing and verification report
+
+The final website must be beautiful, eye-catching, classic, elegant, interactive, professional and easy to use.
+
+Prioritize customer experience, visual storytelling, agricultural authenticity and smooth booking functionality.
+
+Build a website that makes visitors want to experience JAYGIT Farm House in person.

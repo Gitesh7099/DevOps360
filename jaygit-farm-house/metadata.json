@@ -1,0 +1,6 @@
+{
+  "name": "JAYGIT Farm House",
+  "description": "JAYGIT Farm House — Reconnect with Nature. Rediscover Life. Countryside agro-tourism resort, farmhouse stays, lakeside camping, agricultural education, farm-to-table dining, organic spices, and garden celebrations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
