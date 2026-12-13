@@ -6,7 +6,7 @@ coverage/
 *.log
 .env*
 !.env.example
-data/
+/data/
 
 # Sensitive configuration
 .env
@@ -16,7 +16,7 @@ data/
 *.key
 
 # Database files
-data/
+/data/
 *.sqlite
 *.sqlite3
 *.sqlite-wal
@@ -36,7 +36,7 @@ Dockerfile.backup
 *.key
 
 # Database files
-data/
+/data/
 *.sqlite
 *.sqlite3
 *.sqlite-wal
